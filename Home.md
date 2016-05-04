@@ -2,10 +2,10 @@ Welcome to the dockernode wiki! We'll be creating understandable instructions fo
 
 ## Ubuntu 14.04 64-bit [Download](http://www.ubuntu.com/download/ubuntu-kylin)
 ### Git
-`sudo apt get install git `
+`sudo apt get install -y git `
 _git command in path_
 ### Docker (requires 64-bit)
-`sudo apt get install docker.io `
+`sudo apt get install -y docker.io `
 
 docker installed (https://www.docker.com/)
 running (start Docker Quick Terminal
