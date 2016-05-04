@@ -4,4 +4,14 @@ In Ubuntu 14.04 and above simply
 
 `sudo apt-get install docker.io `
 
+`sudo apt-get install -y mongodb `
+
+`sudo apt-get install -y 
+
+
+
+`sudo apt-get install -y docker-engine `
+
+`git clone https://github.com/synereo/dockernode.git SpliciousBKND `
+
 `docker run synereo/synereo `
