@@ -1,10 +1,11 @@
-Welcome to the dockernode wiki! We'll be creating understandable instructions for booting up a synereo node with docker.
+Welcome to the dockernode wiki! We'll be creating understandable instructions for booting up a Synereo node with docker.
 
-## Ubuntu 14.04 [Download](http://www.ubuntu.com/download/ubuntu-kylin)
+## Ubuntu 14.04 64-bit [Download](http://www.ubuntu.com/download/ubuntu-kylin)
 ### Git
-git client installed 
-git command in path
-### Docker
+`sudo apt get install git `
+_git command in path_
+### Docker (requires 64-bit)
+`sudo apt get install docker `
 docker installed (https://www.docker.com/)
 running (start Docker Quick Terminal
 note the default IP address assigned when starting up Docker and for example, default IP address may be 192.168.99.100). Using Kitematic is very helpful. On Linuxes with modern kernels, such as Arch Linux, you can just use plain Docker
