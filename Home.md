@@ -5,7 +5,8 @@ Welcome to the dockernode wiki! We'll be creating understandable instructions fo
 `sudo apt get install git `
 _git command in path_
 ### Docker (requires 64-bit)
-`sudo apt get install docker `
+`sudo apt get install docker.io `
+
 docker installed (https://www.docker.com/)
 running (start Docker Quick Terminal
 note the default IP address assigned when starting up Docker and for example, default IP address may be 192.168.99.100). Using Kitematic is very helpful. On Linuxes with modern kernels, such as Arch Linux, you can just use plain Docker
