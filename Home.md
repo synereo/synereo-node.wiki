@@ -1,6 +1,6 @@
 Welcome to the dockernode wiki! We'll be creating understandable instructions for booting up a synereo node with docker.
 
-# Git
+### Git
 git client installed 
 git command in path
 ### Docker
