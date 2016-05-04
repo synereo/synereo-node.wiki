@@ -15,4 +15,6 @@ note the default IP address assigned when starting up Docker and for example, de
 
 mongodb running version: 2.6.4 (https://www.mongodb.com/) but it worked with the latest version
 ### RabbitMQ
+`sudo apt-get install -y rabbitmq-server `
+
 rabbitmq running version: 3.0.2 erlang version : 5.9.1 (15B03) (http://www.rabbitmq.com/) but works with the latest version by editing rabbitmq.config file (add this entry [{rabbit, [{loopback_users, []}]}] )
