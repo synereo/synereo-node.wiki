@@ -25,6 +25,6 @@ docker run -it -p 80:9000 -e RUN_PORT=9000 -e API_HOST=192.168.99.100 -e API_POR
 ```
 Accessing UI (Edit the IP address if needed):
 Old UI: Old UI: http://192.168.99.100:8888/agentui/agentui.html?demo=false
-New UI: New UI: http://192.168.99.100:80/
+New UI: New UI: http://192.168.99.100
 ```
 The default username, password combination is admin@localhost and a
