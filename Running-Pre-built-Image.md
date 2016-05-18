@@ -1,6 +1,6 @@
 Linux users, install docker using `wget -qO- https://get.docker.com/ | sh`. Windows and Mac user, download Docker installer program from http://docker.com.
 
-After successful installation of Docker, run the following commands to download Synereo docker images:
+After successful installation of Docker, run the following commands to download required docker images:
 ```
 docker pull mongo
 docker pull livelygig/backend
