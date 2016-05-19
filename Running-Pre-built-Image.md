@@ -6,7 +6,7 @@ docker pull mongo
 docker pull livelygig/backend
 docker pull livelygig/uis
 ```
-After download is complete, create docker containers from each image.
+After downloads are complete, create docker containers from each image.
 
 ```
 MongoDB: 
