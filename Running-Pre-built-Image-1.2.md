@@ -15,7 +15,7 @@ docker run --name mdb1 -p 27017:27017 -d mongo
 ```
 ```
 Backendnode (edit MongodDB IP address if need) container:
-docker run -it --link mdb1:mongo -e MONGODB_HOST=192.168.99.100 \
+docker run -it --link mdb1:mongo -e DB_HOST=192.168.99.100 \
              -p 8888:9876 -p 80:9000 --name backendnode \
              -d livelygig/backend:1.2 /usr/local/splicious/splicious.sh
 ```
