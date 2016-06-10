@@ -1,4 +1,6 @@
-Linux users, install docker using `wget -qO- https://get.docker.com/ | sh`. Windows and Mac user, download Docker installer program from https://www.docker.com/products/docker-toolbox.
+Linux users, install docker using `wget -qO- https://get.docker.com/ | sh`. 
+Some Linux distributions require server reboot after running the install script.
+Windows and Mac user, download Docker installer program from https://www.docker.com/products/docker-toolbox.
 
 After successful installation of Docker, run the following commands to download required docker images:
 ```
