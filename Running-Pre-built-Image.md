@@ -23,7 +23,7 @@ Running new UI (edited backend IP address and API_PORT):
 docker run -it -p 80:9000 -e RUN_PORT=9000 -e API_HOST=192.168.99.100 -e API_PORT=8888 --name ui -d livelygig/uis /usr/local/frontui/runsui.sh
 ```
 ```
-Accessing UI (Edit the IP address if needed):
+Accessing UI (Edit the IP address if needed for linux most likely 172.17.0.1):
 Old UI: http://192.168.99.100:8888/agentui/agentui.html?demo=false
 New UI: http://192.168.99.100
 ```
