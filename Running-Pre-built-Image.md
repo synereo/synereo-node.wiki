@@ -16,13 +16,11 @@ docker run --name mdb1 -p 27017:27017 -d mongo
 ```
 ```
 Backendnode (edited MongodDB IP address):
-docker run -it --link mdb1:mongo -e MONGODB_HOST=192.168.99.100 \
-             -p 8888:9876 --name backendnode \
-             -d livelygig/backend /usr/local/splicious/run.sh
+docker run -it --link mdb1:mongo -e MONGODB_HOST=192.168.99.100 -p 8888:9876 --name backendnode -d livelygig/backend /usr/local/splicious/run.sh
 ```
 ```
 Running new UI (edited backend IP address and API_PORT):
-docker run -it -p 80:9000 -e RUN_PORT=9000 -e API_HOST=192.168.99.100 -e API_PORT=8888 -d livelygig/uis /usr/local/frontui/runsui.sh
+docker run -it -p 80:9000 -e RUN_PORT=9000 -e API_HOST=192.168.99.100 -e API_PORT=8888 --name ui -d livelygig/uis /usr/local/frontui/runsui.sh
 ```
 ```
 Accessing UI (Edit the IP address if needed):
