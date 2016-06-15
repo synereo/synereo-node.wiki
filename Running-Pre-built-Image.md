@@ -25,8 +25,12 @@ Running new UI (edit backend IP address and API_PORT if needed i.e. running on l
 docker run -it -p 80:9000 -e RUN_PORT=9000 -e API_HOST=192.168.99.100 -e API_PORT=8888 --name ui -d livelygig/uis /usr/local/frontui/runsui.sh
 ```
 ```
-Accessing UI (Edit the IP address if needed for linux most likely 172.17.0.1):
+Accessing UI (Edit the IP address if needed i.e. for Linux most likely 172.17.0.1):
 Old UI: http://192.168.99.100:8888/agentui/agentui.html?demo=false
 New UI: http://192.168.99.100
+or 
+Old UI: http://172.17.0.1:8888/agentui/agentui.html?demo=false
+New UI: http://172.17.0.1
+
 ```
 The default username, password combination is admin@localhost and a
