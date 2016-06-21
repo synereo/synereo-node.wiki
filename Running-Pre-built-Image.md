@@ -33,4 +33,5 @@ Old UI: http://172.17.0.1:8888/agentui/agentui.html?demo=false
 New UI: http://172.17.0.1
 
 ```
-The default username, password combination is admin@localhost and a
+The default username is [admin@localhost]
+The default password is [a]
