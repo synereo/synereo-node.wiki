@@ -35,3 +35,4 @@ New UI: http://172.17.0.1
 ```
 The default username is [admin@localhost]
 The default password is [a]
+```
