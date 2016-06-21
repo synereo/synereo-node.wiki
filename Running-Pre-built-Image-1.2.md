@@ -33,4 +33,4 @@ Accessing UI (Edit the IP address if needed):
 Old UI: http://192.168.99.100:8888/agentui/agentui.html?demo=false
 New UI: http://192.168.99.100
 ```
-The default username, password combination is admin@localhost and a
+The default username is admin@localhost and password for it is "a" without the quote.
