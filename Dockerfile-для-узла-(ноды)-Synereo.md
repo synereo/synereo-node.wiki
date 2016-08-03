@@ -16,7 +16,7 @@
 Скачайте [файл конфигурации](https://raw.githubusercontent.com/synereo/dockernode/single/Dockerfile) в директорию по вашему выбору (мы назвали директорию snodedir) и назовите его "Dockerfile". Вы можете использовать для этого следующую компанду в командной строке Docker: `curl -sL https://raw.githubusercontent.com/synereo/dockernode/single/Dockerfile -o Dockerfile`
 
 ## Соберите Docker-образ 
-Выполните следующие команды (Указанна выше команда для скачивания исполняется после первого шага.:
+Выполните следующие команды (Указанная выше команда для скачивания исполняется после первого шага.):
     
 * 1. `cd snodedir`
 
