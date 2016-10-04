@@ -28,7 +28,7 @@ It will download approximately  750 MB of data.
 ### Running standalone node 
 After the build completes, run the following command (First time usage) to create a Docker container named `synereo-node-01`:
 ```
-$ docker run -itd -p 443:9876 -h mynodehost --dns 8.8.8.8 --name synereo-node-01 synereo-node
+$ docker run -itd -p 443:9876 -h mynodehost --dns 8.8.8.8 --name synereo-node-01 livelygig/precompilednode
 ```
 
 ## Accessing the Synereo Social Platform
