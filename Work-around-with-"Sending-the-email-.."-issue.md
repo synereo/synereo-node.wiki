@@ -4,7 +4,7 @@ If you encounter, "Sending the email to the following server failed : smtp.googl
 Run (you may need to change the container name below)
 
 ```
-docker logs -f synereo-node-01
+docker logs -f synereo-node-01 | grep token
 ```
 
 * Above command will result into a long scrolling log from the container and locate "token://" and you would notice a eight  alphanumeric characters next to it for example "token://a95e65e9". Take the alphanumeric characters and will used to verify the token in "Verify your token" screen.
