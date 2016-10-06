@@ -20,7 +20,7 @@ Please make sure Docker is running and open command prompt for Docker ("CLI", Ki
 
 ### Build docker image using 
 ```
-$ docker pull livelygig/synereonode
+# docker pull livelygig/synereonode
 ```
 
 It will download approximately  750 MB of data.
@@ -28,7 +28,7 @@ It will download approximately  750 MB of data.
 ### Running standalone node 
 After the build completes, run the following command (First time usage) to create a Docker container named `synereo-node-01`:
 ```
-$ docker run -itd -p 443:9876 -h mynodehost --dns 8.8.8.8 --name synereo-node-01 livelygig/synereonode
+# docker run -itd -p 443:9876 -h mynodehost --dns 8.8.8.8 --name synereo-node-01 livelygig/synereonode
 ```
 
 ## Accessing the Synereo Social Platform
@@ -67,7 +67,7 @@ After successful login, there may be a delay before you can see blockchain walle
 To stop the container:
 
 ```
-$ docker stop synereo-node-01
+# docker stop synereo-node-01
 ```
 
 ## General Usage
@@ -75,7 +75,7 @@ $ docker stop synereo-node-01
 To restart the container:
 
 ```
-$ docker start synereo-node-01
+# docker start synereo-node-01
 ```
 
 ## Further Help
