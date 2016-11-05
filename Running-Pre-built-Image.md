@@ -5,6 +5,7 @@
 This is an **experimental**, pre-release software and should be used **for testing purposes only**. While the software is in pre-release phase, there is a **high likelihood of data loss** and **features will change** without notice.
 
 ## Prerequisites
+* Gmail (Google's mail) based valid email address for sending validation code for new users
 * Basic knowledge of [Docker](https://www.docker.com)
   * New users should start [here](https://docs.docker.com/engine/understanding-docker/)
 * A machine capable of running [Docker](https://www.docker.com), with at least 4 GB RAM (> 8 GB recommended)
@@ -16,20 +17,24 @@ This is an **experimental**, pre-release software and should be used **for testi
 
 ## Installation
 
-Please make sure Docker is running and open command prompt for Docker ("CLI", Kitematic -> "Docker CLI" lower left hand corner).
+Please make sure Docker is running and open command prompt for Docker ("CLI", Kitematic -> "Docker CLI" lower left hand corner). You may need "sudo" permission to run the commands below.
 
 ### Build docker image using 
 ```
-# docker pull livelygig/synereonode
+# docker pull livelygig/gloseval
 ```
 
-It will download approximately  750 MB of data.
+It will download approximately  2 GB of data.
 
 ### Running standalone node 
 After the build completes, run the following command (First time usage) to create a Docker container named `synereo-node-01`:
+
+(Please update EMAIL_AUTH_USERNAME, EMAIL_AUTH_PASSWORD and EMAIL_FROM_ADDRESS below with Gmail based email id and this is prerequisite. The password is clear text at this moment and we will provide flexibility in coming days)
+
 ```
-# docker run -itd -p 443:9876 -h mynodehost --dns 8.8.8.8 --name synereo-node-01 livelygig/synereonode
+# docker run -itd -p 443:9876 -e EMAIL_AUTH_USERNAME=[change_me] -e EMAIL_AUTH_PASSWORD=[change_me] -e EMAIL_FROM_ADDRESS=[chamge_metoo]@gmail.com -h mynodehost --dns 8.8.8.8 --name synereo-node-01 livelygig/gloseval
 ```
+For example - EMAIL_AUTH_USERNAME=s52.38.13.42, EMAIL_AUTH_PASSWORD=donttrythis and EMAIL_FROM_ADDRESS=s52.38.13.42@gmail.com
 
 ## Accessing the Synereo Social Platform
 
